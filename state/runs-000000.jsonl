@@ -1,5 +1,3 @@
-{"assets":45598,"changes":8,"finished_at":"2026-11-19T18:41:24Z","id":31,"message":"快照比对完成","platform":"hackerone","programs":449,"started_at":"2026-11-19T18:41:23Z","status":"success"}
-{"assets":0,"changes":0,"finished_at":"2026-11-19T18:41:27Z","id":32,"message":"项目标识重复","platform":"bugcrowd","programs":0,"started_at":"2026-11-19T18:41:27Z","status":"failed"}
 {"assets":45619,"changes":25,"finished_at":"2026-11-20T00:56:00Z","id":33,"message":"快照比对完成","platform":"hackerone","programs":449,"started_at":"2026-11-20T00:56:00Z","status":"success"}
 {"assets":4123,"changes":19,"finished_at":"2026-11-20T00:56:04Z","id":34,"message":"快照比对完成","platform":"bugcrowd","programs":297,"started_at":"2026-11-20T00:56:04Z","status":"success"}
 {"assets":45617,"changes":2,"finished_at":"2026-11-20T08:33:08Z","id":35,"message":"快照比对完成","platform":"hackerone","programs":449,"started_at":"2026-11-20T08:33:07Z","status":"success"}
@@ -98,3 +96,5 @@
 {"assets":4116,"changes":0,"finished_at":"2026-12-07T13:26:22Z","id":128,"message":"远端快照未变化（304）","platform":"bugcrowd","programs":296,"started_at":"2026-12-07T13:26:22Z","status":"success"}
 {"assets":45352,"changes":62,"finished_at":"2026-12-08T03:12:31Z","id":129,"message":"快照比对完成","platform":"hackerone","programs":447,"started_at":"2026-12-08T03:12:31Z","status":"success"}
 {"assets":4094,"changes":23,"finished_at":"2026-12-08T03:12:35Z","id":130,"message":"快照比对完成","platform":"bugcrowd","programs":295,"started_at":"2026-12-08T03:12:35Z","status":"success"}
+{"assets":45358,"changes":16,"finished_at":"2026-12-08T14:27:04Z","id":131,"message":"快照比对完成","platform":"hackerone","programs":448,"started_at":"2026-12-08T14:27:04Z","status":"success"}
+{"assets":4091,"changes":5,"finished_at":"2026-12-08T14:27:07Z","id":132,"message":"快照比对完成","platform":"bugcrowd","programs":295,"started_at":"2026-12-08T14:27:07Z","status":"success"}
